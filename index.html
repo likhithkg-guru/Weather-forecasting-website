@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App - By Likhith</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+<div class="container">
+
+    <div class="header">
+        <div class="search-box">
+            <input type="text" id="user-location" placeholder="Search for places...">
+
+            <select class="converter" id="converter">
+                <option value="metric">°C</option>
+                <option value="imperial">°F</option>
+            </select>
+
+            <button id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="weather-notification" class="weather-notification">
+        Loading today's weather update...
+    </div>
+
+    <div class="weather-content">
+
+        <div class="main-weather">
+            <h2 id="city-name"></h2>
+            <p id="current-date"></p>
+
+            <img id="main-icon">
+            <h1 id="main-temp"></h1>
+            <p id="feels-like"></p>
+            <p id="description"></p>
+        </div>
+
+        <div class="highlights">
+            <h2>Today's Highlights</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card"><h3>Humidity</h3><p id="humidity-value"></p></div>
+                <div class="highlight-card"><h3>Wind</h3><p id="wind-value"></p></div>
+                <div class="highlight-card"><h3>Clouds</h3><p id="clouds-value"></p></div>
+                <div class="highlight-card"><h3>Pressure</h3><p id="pressure-value"></p></div>
+                <div class="highlight-card"><h3>Sunrise</h3><p id="sunrise-value"></p></div>
+                <div class="highlight-card"><h3>Sunset</h3><p id="sunset-value"></p></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="forecast-section">
+        <h2>This Week</h2>
+        <div class="forecast-grid" id="forecast-grid"></div>
+    </div>
+
+    <div class="graph-section">
+        <h2>Climate Trend (Next 10 Days)</h2>
+        <canvas id="climateGraph"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
